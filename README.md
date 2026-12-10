@@ -1,6 +1,8 @@
 Prédiction de la conversion marketing (`RandomForestClassifier`)
 1- la problématique 
-Problème abordé Nous disposons d’un échantillon de données constitué de 8 000 prospects issus de campagnes marketing digitales. 
+Problème abordé Nous disposons d’un échantillon de données 
+constitué de 8 000 prospects issus de campagnes marketing digitales. 
+
 2- l'objectif
 L'idée est de prédire, à partir du profil et du comportement de chaque visiteur, s'il va convertir ou pas. Cette prédiction permet à l’équipe marketing de se concentrer sur les prospects les plus prometteurs et d’optimiser l’allocation du budget publicitaire.
 3. Résultats
